@@ -9,13 +9,13 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
       manifest: {
-        name: 'Inventario Sala Chocolatt',
-        short_name: 'Chocolatt',
-        description: 'Gestor de inventario y tareas para la sala Chocolatt',
-        theme_color: '#0f172a', // Color del header (slate-900)
+        name: 'Inventario Sala Chocolatte',
+        short_name: 'Chocolatte',
+        description: 'Gestor de inventario y tareas para la sala Chocolatte',
+        theme_color: '#0f172a',
         background_color: '#0f172a',
-        display: 'standalone', // Esto oculta la barra del navegador
-        orientation: 'portrait', // Bloquea la app en vertical
+        display: 'standalone',
+        orientation: 'any', // <-- CAMBIA 'portrait' POR 'any' (o borra esta línea entera)
         icons: [
           {
             src: 'pwa-192x192.png',
